@@ -17,7 +17,7 @@ herhaal dit tot alles werkt en de conventies volgt
 - art: hier word alle art opgezet zodra het klaar is word het naar de dev branched gepulled zodat het geïmplementeerd kan worden
 
 ## normalle branches: 
-- elke grote feature krijg zijn eigen branch met de naam origin/[feature name]
+- elke feature krijg zijn eigen branch met de naam feature/[feature name] or hotfix/[hotfix name]
 
 - zodra een feature nodig is op Final test/before sprint word er een pull request aangemaakt en nagekeken door de gitmaster voor
 
