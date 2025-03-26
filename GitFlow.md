@@ -25,7 +25,7 @@ herhaal dit tot alles werkt en de conventies volgt
 
 # commits:
 
-<Type> [Scope]: Subject
+{Type} [Scope]: Subject
 
 Type:
 - Art: Alles wat met art te maken heeft (textures, models, materials)
@@ -43,4 +43,4 @@ Subject:
 - Korte uitleg over wat er aangemaakt/veranderd is.
 
 Voorbeeld:
-<Art> [Player]: Added eyes to character material.
+{Art} [Player]: Added eyes to character material.
