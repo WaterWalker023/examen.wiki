@@ -25,4 +25,4 @@ herhaal dit tot alles werkt en de conventies volgt
 
 # commits:
 
-noteer in 10 worden wat je hebt gedaan
+Noteer in 10 worden wat je hebt gedaan
