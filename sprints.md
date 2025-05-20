@@ -176,4 +176,34 @@ Voor de komende sprint willen we meer communiceren met elkaar en de devs. Ook wi
 
 Tijdens het gesprek werd ons gevraagd of we vertrouwen hadden in onze game. Als team waren we het erover eens dat ons concept goed was doordacht en zeker haalbaar is. Na de presentatie zijn we samen gaan zitten om alles te evalueren. We bespraken welke stappen we moeten nemen om het concept verder te concretiseren en haalbaar te maken, zodat we in de volgende fase sterker voor de dag komen. 
 
+# Sprint review 2 
+
+ 
+
+Feedback: 
+
+* De vibe van de tuin is wel cool. Het is niet helemaal duidelijk waarom je iets doet.  
+
+* Mijn Tik-Tok generatie brein moet binnen 5 sec weten wat je moet doen.  
+
+* Waar moet ik heen? Pijltje? De tijd doet niks. (zit geen druk achter.)  
+
+* Rat doet niks 
+
+* Frustratie als je iets oppakt want je kan dan niet meer springen. 
+
+* Zorg dat de spelers zich slim kunnen voelen 
+
+ 
+
+## Plan playtest: 
+
+Woensdag einde dag playtest ready na de vakantie, zodat we kunnen gaan playtesten vrijdag
+ 
+
+## Wat willen we beter doen voor de volgende sprint: 
+
+Communicatie onder de dev gaat heel goed alleen met de artists gaat het een stuk minder. Hopen dat we dat kunnen verbeteren. Op github 
+hebben we vaak merge conflicts deze kosten best wel veel tijd om op te lossen. Dus meer zeggen met welke files je bezich bent.
+ 
   
