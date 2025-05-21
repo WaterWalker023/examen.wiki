@@ -11,7 +11,7 @@
 | Leonita |  |  | Enemies schetsen & style guide bedenken | doc |  | powerpoint | Styleguide plus documentatie | Style guide plus enemy onderzoek |  | Documentatie Bespreken lars. Styleguide vijand en start |  | character modelen |  |  | Character kleding, ptt en docu | Base aanpassen, Uitwerking | Kleding Model werken. | Kleding afronden en hopelijk uven | Afronden van char en meshes aanleveren voor skinning |
 | Amy |  |  | Character design |  |  |  | Documentatie karakter plus onderzoek | Characters docu plus schetsen uitwerken. |  |  |  | Character design afmaken en afschrijven. |  |  | Rigging script en helpen met ptt zo nodig | Skinning | Animeren loop animitie |  | Idle en ren animatie |
 
-#Stand Down
+# Stand Down
 |  | 24/03/2025 | 25/03/2025 | 01/04/2025 | 03/04/2025 | 07/04/2025 | 09/04/2025 | 10/04/2025 | 14/04/2025 | 15/04/2025 | 16/04/2025 | 23/04/2025 | 24/04/2025 | 08/05/2025 | 09/05/2025 | 15/05/2025 | 16/05/2025 |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Bor | To'dos gemaakt & unity project op laptop gezet. Nog kort gekeken naar code conventions |  | day night cycle | UI basics geïmplementeerd in main scene. | docemutatie en c++ | player can jump | bugg gefixt main menu | Aan order systeem gewerkt | Order system |  | Verder gewerkt aan order system + een begin gemaakt aan de game over UI | order systeem | Game over screen werkt. | Game over screen multiplayer maken plus UI Invoegen | Arrow Inleveren gaat naar dicht bijzijnde item, game over | pause game gefixt |  |  |  |
