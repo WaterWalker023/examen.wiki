@@ -6,6 +6,18 @@ Hoewel je dan wel nieuwe orders hebt, zie je ze alleen niet omdat de texts op fa
 
 Hoe ik dit heb opgelost is als de texten niet gelijk zijn aan 0 dan zet hij de texts op true, hierdoor zie je weer je nieuwe orders met texts.
 
+Error
+```mermaid
+graph TD;
+    A(["Order Text"])-->B(["= 0"])-->C(["Text = false"])-->D(["Texts no longer visible"]);
+    D-->F(["Receiving new orders"])-->E(["Not visible because text false"])
+```
+Fixed error
+```mermaid
+graph TD;
+    A(["Order Text"])-->B(["= 0"])-->C(["Text = false"]);
+```
+
 # Main Menu - Start Button Wil Niet Werken
 
 Wanneer je de game wou starten, kon je wel klikken op de start knop maar het deed niks.
