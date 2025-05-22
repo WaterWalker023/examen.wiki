@@ -19,16 +19,73 @@ void Start()
 
 ## Update() & tutorial()
 
-In the beginning of the update we check if the game has begun with this if statement ```h```.
-Then we call the ```h``` function.
+In the beginning of the update we check if the game has begun with this if statement ```if (!GameObject.FindWithTag("Canvas").GetComponent<MainMenu>().HasClicked) return;```.
+If that is true then we call the ```tutorialOrder();``` function.
 
-In this function we check if the 4th number we set at the start is 0 ```h```, when that turns true it will set the boolean ```h``` true.
-Then back in the update 
+In this function we check if the 4th number we set at the start is equal to 0 ```if (currentOrders[3] == 0)```, when that turns true it will set the boolean ```tutorialCompleted``` true.
+
+```ruby
+private void tutorialOrder()
+    {
+        if (currentOrders[3] == 0)
+        {
+            tutorialCompleted = true;
+        }
+    }
+```
+
+Then back in the update when the ```tutorialCompleted```  is true we call the ```SelectedOrder();``` function. \ 
+Which will start a process that will create our next order.
+
+This piece of code is sadly not used in the game but we are planning on using it in the end.
+We create an variable ```var ordersDone = 0;``` and then with an for loop ```for (int i = 0; i < currentOrders.Length; i++)``` we add all the amount of current orders to the ```ordersDone``` variable which works likes this in the background.
+
+```ruby
+Carrot = 3;
+Lettuce = 1;
+Pumpkin = 2;
+Onion = 4;
+
+Carrot + Lettuce + Pumpkin + Onion = ordersDone;
+  3    +    1    +    2    +   4   =     10
+```
+
+Then with an if statement ```if (ordersDone == 0)``` we check if ```ordersDone``` is equal to 0. If that is true then it will call the ```OrderCompleted();``` function.
+
+And lastly in the ```Update()``` we check with an if statement ```if (ordersCompleted < maxAmountOfOrdersDaily && GameObject.FindWithTag("Canvas").GetComponent<dayNightCycle>().GetTime == 0)``` if the amount of orders that are completed are lower then the max amount of orders.
+
+We also check if time is equal to 0, if that is true then time will be set still with ```Time.timeScale = 0;```.
+
+```ruby
+void Update()
+    {
+        if (!GameObject.FindWithTag("Canvas").GetComponent<MainMenu>().HasClicked) return;
+        tutorialOrder();
+        if (!tutorialCompleted) return;
+        SelectedOrder();
+
+        var ordersDone = 0;
+        for (int i = 0; i < currentOrders.Length; i++)
+        {
+            ordersDone += currentOrders[i];
+        }
+        
+        if (ordersDone == 0)
+        {
+            OrderCompleted();
+        }
+
+        if (ordersCompleted < maxAmountOfOrdersDaily && GameObject.FindWithTag("Canvas").GetComponent<dayNightCycle>().GetTime == 0)
+        {
+            Time.timeScale = 0;
+        }
+    }
+```
 
 ## OrderCompleted()
 
 We wanted for the player an order system so that they know which ingredients they needed to get and how many. \
-How the **Order System** works it that each time the if statement ```ordersDone == 0``` it will then get the function ```OrderCompleted()```.
+How the **Order System** works it that each time in the ```Update()``` the if statement ```ordersDone == 0``` it will then get the function ```OrderCompleted()```.
 
 ```ruby
 if (ordersDone == 0)
