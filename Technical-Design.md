@@ -4,11 +4,17 @@ This is the technical design document for Sprout Scouts
   - Order system
 
 # Order System
-We wanted for the player an order system so that they know which ingredients they needed to get and how many. \
-How the **Order System** works it that each time the ```ordersDone == 0``` it will then get the function ```OrderCompleted()```.
+## OrderCompleted()
 
-In the ```OrderCompleted()``` function it will increase an integer for how many orders you have completed. It will put 2 booleans on false, so that they can be set to true later again. After that it will get the ```SelectedOrder()``` function.
+We wanted for the player an order system so that they know which ingredients they needed to get and how many. \
+How the **Order System** works it that each time the if statement ```ordersDone == 0``` it will then get the function ```OrderCompleted()```.
+
 ```ruby
+if (ordersDone == 0)
+        {
+            OrderCompleted();
+        }
+
 private void OrderCompleted()
     {
         ordersCompleted++;
@@ -20,7 +26,12 @@ private void OrderCompleted()
     }
 ```
 
-In the ```SelectedOrder()``` function it will check if the ```orderSelected``` boolean is true. Since we put it on false now it wont continue, but we put it in this function back to true so the if statement will be true as well. It will then get an integer and give it an random number between two integers we give. After that we get the ```SwitchOrder(selectedOrders)``` function and ```RandomizeOrder()``` function. We shall first go to the ```SwitchOrder(selectedOrders)``` function
+In the ```OrderCompleted()``` function it will increase an integer for how many orders you have completed. It will put 2 booleans on false, so that they can be set to true later again. After that it will get the ```SelectedOrder()``` function.
+
+## SelectedOrder()
+
+In the ```SelectedOrder()``` function it will check if the ```orderSelected``` boolean is true. Since we put it on false now it won't continue, but we put it in this function back to true so the if statement will be true as well. It will then get an integer and give it an random number between two integers we give.
+
 ```ruby
 private void SelectedOrder()
     {
@@ -33,5 +44,89 @@ private void SelectedOrder()
     }
 ```
 
-In the ```SwitchOrder(selectedOrders)``` function we have an list of texts that we go through with an for loop.
-In that for loo
+After that we get the ```SwitchOrder(selectedOrders)``` function and ```RandomizeOrder()``` function. We shall first go to the ```SwitchOrder(selectedOrders)``` function.
+
+## SwitchOrder()
+
+In this function we say which ingredients you get for order. So if you have as ingredients an Carrot, Lettuce, Pumpkin and Onion. Then this function will decide which of these 4 will be enabled / disabled. \
+For example if these were the numbers given by the code below:
+```ruby
+Carrot = 1;
+Lettuce = 0;
+Pumpkin = 1;
+Onion = 0;
+```
+This then means that for your next order you only need carrot(s) and pumpkin(s). The rest is disabled because their number is 0. \
+Now I will explain how this function decides which ingredients are chosen for the player's next order.
+
+In the ```SwitchOrder(selectedOrders)``` function we have an list of texts that we go through with an for loop ```for (int s = 0; s < orderTexts.Count; s++)```. \
+In that for loop we give the list ```orderTexts``` an random number between 0 and 1. ```orderTexts[s].text = Random.Range(orderOff, orderOn).ToString();```
+
+In another for loop ```for (int s = 0; s < orderTexts.Count; s++)``` we check what number all the texts got. If the number was 0, they are put on false which disables them. ```orderTexts[s].enabled = false;``` \
+In the ```else``` we say that the if the number is anything but 0, then those texts are put on true which enables them. ```orderTexts[s].enabled = true;```
+
+```ruby
+private void SwitchOrder(int newOrder)
+    {
+        for (int s = 0; s < orderTexts.Count; s++)
+        {
+            orderTexts[s].text = Random.Range(orderOff, orderOn).ToString();
+            totalOnOff += int.Parse(orderTexts[s].text);
+        }
+
+        if (totalOnOff == 0)
+        {
+            orderTexts[1].text = "1";
+        }
+        
+        for (int s = 0; s < orderTexts.Count; s++)
+        {
+            if (orderTexts[s].text == orderOff.ToString())
+            {
+                orderTexts[s].enabled = false;
+            }
+            else
+            {
+                orderTexts[s].enabled = true;
+            }
+        }
+    }
+```
+
+In the event that all numbers are 0, the if statement ```if (totalOnOff == 0)``` will put always at least on text on 1. Which is in this case the second text of the list. ```orderTexts[1].text = "1";```
+
+## RandomizeOrder()
+
+We shall now go to the ```RandomizeOrder()``` function. In this function we give the ingredients that are chosen for example the carrot and pumpkin of earlier their amount that the player's need to get.
+```ruby
+Carrot = 4;
+Pumpkin = 2;
+```
+This means that the player's need to collect 4 carrots and 2 pumpkins, now I will explain how the ``RandomizeOrder()``` function does this. \
+First the for loop ```for (var i = 0; i < orders.Length; i++)``` will go through the amount of orders there are possible to have.
+
+Then it will check with an if statement ```if (orderTexts[i].text != orderOff.ToString())``` if those numbers that each text has been given in the ```SwitchOrder()``` function is equal to 0. \
+Those that are not equal will receive their order amount with an random number between 1 and 4. ```currentOrders[i] = orders[i] = Random.Range(minOrder, maxOrder);```
+
+Then it will put the ```orderRandomized``` boolean true, meaning that it won't go through the for loop again because this if statement ```if (orderRandomized) return;``` is now true. \
+Then with this for loop ```for (int i = 0; i < orderTexts.Count; i++)``` it will give all the texts their number which is then displayed on screen with this ```orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);```.
+
+```ruby
+private void RandomizeOrder()
+    {
+        if (orderRandomized) return;
+        for (var i = 0; i < orders.Length; i++)
+        {
+            if (orderTexts[i].text != orderOff.ToString())
+            {
+                currentOrders[i] = orders[i] = Random.Range(minOrder, maxOrder);
+                orderRandomized = true;
+            }
+        }
+
+        for (int i = 0; i < orderTexts.Count; i++)
+        {
+            orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);
+        }
+    }
+```
