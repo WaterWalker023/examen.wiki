@@ -12,7 +12,7 @@ De Code Convention staan [hier](https://github.com/WaterWalker023/examen/wiki/co
 De Git Convention staan [hier](https://github.com/WaterWalker023/examen/wiki/GitFlow).
 
 ## Communication
-We hebben Discord gebruikt voor interne communicatie. een invite link voor de discord staat [hier](https://discord.gg/vvBUEXkzGN)
+We hebben Discord gebruikt voor interne communicatie. een invite link voor de discord staat [hier](https://discord.gg/vvBUEXkzGN).
 
 ## Miro
-we hebben Miro voor project management todos en userstorys gebruikt. een link voor het is [hier](https://miro.com/app/board/uXjVIOA5Uyw=/)
+we hebben Miro voor project management todos en userstorys gebruikt. een link voor het is [hier](https://miro.com/app/board/uXjVIOA5Uyw=/).
