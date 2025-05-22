@@ -16,4 +16,4 @@ Welcome to the Sprout Scouts wiki!
 - 📊 [**Sprint Reviews**](https://github.com/WaterWalker023/examen/wiki/sprints)
 <br />
 
-- 🧠 [**Miro Board**](https://miro.com/app/board/uXjVIOA5Uyw=/?share_link_id=260163997575)
+- 🧠 [**Miro Board**](https://miro.com/app/board/uXjVIOA5Uyw=/)
