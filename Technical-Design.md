@@ -4,6 +4,27 @@ This is the technical design document for Sprout Scouts
   - Order system
 
 # Order System
+## Start()
+
+At the start of the game we give the 4th ingredient an number as part of an tutorial. \
+We set this by giving the current order number 4 a number ```currentOrders[3] = 1;```. We then update the text so that it is displayed in game ```orderTexts[3].text = currentOrders[3].ToString(": " + currentOrders[3]);```.
+
+```ruby
+void Start()
+    {
+        currentOrders[3] = 1;
+        orderTexts[3].text = currentOrders[3].ToString(": " + currentOrders[3]);
+    }
+```
+
+## Update() & tutorial()
+
+In the beginning of the update we check if the game has begun with this if statement ```h```.
+Then we call the ```h``` function.
+
+In this function we check if the 4th number we set at the start is 0 ```h```, when that turns true it will set the boolean ```h``` true.
+Then back in the update 
+
 ## OrderCompleted()
 
 We wanted for the player an order system so that they know which ingredients they needed to get and how many. \
@@ -130,3 +151,45 @@ private void RandomizeOrder()
         }
     }
 ```
+
+## CheckIngredient(Collsion other)
+
+In this function we check what happens when an ingredient with their tag delivers the ingredient to the Order System object with this script on it. \
+This function ensures that when an ingredient is delivered that their order number will go down
+
+We use an for loop ```for (int i = 0; i < ingredientsTags.Length; i++)``` to go through the ingredients tag list. Then we check with an if statement ```if (other.gameObject.CompareTag(ingredientsTags[i]))``` if the other object that hits us has one of the tags on it that we have in our ingredients tag list. 
+
+With another if statement ```if (currentOrders[i] == 0)``` we check if their current order number is already 0, if that is true then the object will only be destroyed ```Destroy(other.gameObject);```. \
+And with ```else``` we say that if the current order number is higher then 0 lower the current order of the ingredient that you delivered ```currentOrders[i]--;```.
+
+Then destroy the ingredient ```Destroy(other.gameObject);```, update the text of the ingredient ```orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);``` and finally add extra time to the timer because you have delivered an ingredient ```GameObject.FindWithTag("Canvas").GetComponent<dayNightCycle>().GetTime += ingredientTimeAdd;```.
+
+```ruby
+private void CheckIngredient(Collision other)
+    {
+        for (int i = 0; i < ingredientsTags.Length; i++)
+        {
+            if (other.gameObject.CompareTag(ingredientsTags[i]))
+            {
+                if (currentOrders[i] == 0)
+                {
+                    Destroy(other.gameObject);
+                }
+                else
+                {
+                    currentOrders[i]--;
+                    Destroy(other.gameObject);
+                
+                    orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);
+                    GameObject.FindWithTag("Canvas").GetComponent<dayNightCycle>().GetTime += ingredientTimeAdd;
+                }
+            }
+            else if (!other.gameObject.CompareTag(ingredientsTags[i]))
+            {
+                Destroy(other.gameObject);
+            }
+        }
+    }
+```
+
+With an else if statement ```else if (!other.gameObject.CompareTag(ingredientsTags[i]))``` we check if you deliver an object that does not have an tag of the ingredients list, if that is true then that object will be destroyed ```Destroy(other.gameObject);```.
