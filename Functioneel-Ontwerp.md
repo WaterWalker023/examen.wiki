@@ -28,7 +28,7 @@ De pijl wijst naar de dichstbijzijnde ingredienten, dus volg de pijl. Maar kijk 
 
 Ook moet je uitkijken voor ratten die rondlopen, zij eten graag een fairy op met wat voor ingredient ze vasthouden. Maar ratten houden niet van uien en voor jullie huis ligt een rij aan uien. De ratten zullen hier niet voorbij komen, van de rij uien aan de kant van jullie huis zijn jullie veilig.
 
-## Game gameplay diagram
+## Gameplay diagram
 
 In de diagram hieronder zie je de gameplay loop van Sprout Scouts.
 
@@ -65,7 +65,7 @@ graph LR;
     K3@{shape: diamond, label: No}-->J1;
 ```
 
-## Game gameplay video
+## Gameplay video
 
 Hieronder zie je een video van de gameplay loop van Sprout Scouts. \
 (video)
