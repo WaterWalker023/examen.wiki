@@ -3,7 +3,8 @@ Dit is onze functioneel ontwerp.
 - Game
   - Concept
   - Final product
-  - Gameplay
+  - Gameplay diagram
+  - Gameplay video
 
 ## Concept
 
