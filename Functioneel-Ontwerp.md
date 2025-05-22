@@ -3,7 +3,12 @@ Dit is onze functioneel ontwerp.
 - Game
   - Concept
   - Final product
-  - Gameplay diagram
+  - Diagrammen
+    - Player diagram
+    - Enemy diagram
+    - Order systeem diagram
+    - Arrow guide diagram
+    - Timer diagram
   - Gameplay video
 
 ## Concept
@@ -28,9 +33,11 @@ De pijl wijst naar de dichstbijzijnde ingredienten, dus volg de pijl. Maar kijk 
 
 Ook moet je uitkijken voor ratten die rondlopen, zij eten graag een fairy op met wat voor ingredient ze vasthouden. Maar ratten houden niet van uien en voor jullie huis ligt een rij aan uien. De ratten zullen hier niet voorbij komen, van de rij uien aan de kant van jullie huis zijn jullie veilig.
 
-## Gameplay diagram
+## Diagrammen
 
 In de diagram hieronder zie je de gameplay loop van Sprout Scouts.
+
+### Player diagram
 
 ```mermaid
 graph LR;
@@ -67,6 +74,22 @@ graph LR;
     L1@{ shape: delay, label: Arrow guide}-->L2[Arrow guides player to closest ingredient]-->A6;
     L1-->L3[Arrow guides players back to home to deliver ingredient]-->A8;
 ```
+
+### Enemy diagram
+
+Enemy diagram hier
+
+### Order systeem diagram
+
+Order systeem diagram hier
+
+### Arrow guide diagram
+
+Arrow guide diagram hier
+
+### Timer diagram
+
+Timer diagram hier
 
 ## Gameplay video
 
