@@ -15,7 +15,6 @@ Wat het dus bleek is dat tijdens mijn pull request een benaming van de start fun
 Hetzelfde gelde voor "quitGame" naar "QuitGame".
 
 Ik heb deze toen opnieuw gereconnect naar de buttons & toen werkte ze weer perfect.
----
 
 # Main Menu - Bewegen Terwijl Je In De Main Menu Bent
 
@@ -24,7 +23,6 @@ Ik probeerde eerst de movement uitdoen in een hert script maar het half, je kon 
 
 Toen heb ik met behulp van Mauro variable gemaaakt met PlayerInputManager als class. Dan hebben we het hele movement script gepakt & het dan uitgezet.
 Dan wanneer je op start hebt geklikt, dan zetten we het script weer aan. Dan kan je niet bewegen terwijl je in de main menu zit, maar wel wanneer de game begint.
----
 
 # Arrow Guide - Kijkt naar het huis terwijl die daar niet naar hoort te kijken
 
@@ -37,7 +35,6 @@ Als je het object vasthoude dan wijste het naar de huis. Maar zodra de ingredien
 Later heb ik dit beter gefixt met Mauro waar we alleen de if statement behouden & 1 getter. 
 De if statement checkt of je het object vasthoud, zo ja kijk dan naar het huis. 
 Dan gebruiken we een else om te zeggen dat de arrow anders altijd naar de dichstbijzijnde ingredient moet wijsen.
----
 
 # Game Over - Je kan je camera horizontaal bewegen terwijl de game voorbij is.
 
@@ -48,4 +45,3 @@ We hebben het uiteindelijk kunnen fixen door een varaible te maken waarin staat 
 We gebruiken dan een foreach loop om daarvan alle players te pakken.
 Van de object met de tag zijn parent zetten we de playermovement script uit & de camera.
 En dan kan je niet bewegen wanneer de game voorbij is.
----
