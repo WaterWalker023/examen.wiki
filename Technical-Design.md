@@ -2,6 +2,8 @@ This is the technical design document for Sprout Scouts
 ```h```
 - Gameplay
   - Order system
+  - Player
+  - Item System
 
 # Order System
 ## Start()
