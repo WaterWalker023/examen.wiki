@@ -252,3 +252,90 @@ private void CheckIngredient(Collision other)
 ```
 
 With an else if statement ```else if (!other.gameObject.CompareTag(ingredientsTags[i]))``` we check if you deliver an object that does not have an tag of the ingredients list, if that is true then that object will be destroyed ```Destroy(other.gameObject);```.
+
+# Player 
+
+we decide to use unitys new Input System for the player because it could handle both controller and mouse & keyboard. 
+
+## Player Movement 
+
+The Start function for Player Movment is a bit big but that is because we need to bind all the Input System actions that are needed. 
+<br />
+
+then we locked the cursor the the game window so that you cant click out of it
+and we get a reference to the CharacterController this is so that we can actually move the player. 
+<br />
+
+we found a issues with the way we where spawning player causing them to end up in side of each other this was because the CharacterController was keeping the pos of the player to 0,0,0 to fix this we turn of CharacterController set the pos with in a random range and then turn it on again.
+ 
+```ruby
+void Start() 
+{ 
+    _inputActionAsset = GetComponent().actions; 
+    _playerInputMap = _inputActionAsset.FindActionMap("PLayer"); 
+  
+    _moveAction = _playerInputMap.FindAction("Move"); 
+    _sprintAction = _playerInputMap.FindAction("Sprint"); 
+    _lookAction = _playerInputMap.FindAction("Look"); 
+    _jumpAction = _playerInputMap.FindAction("Jump"); 
+
+    Cursor.lockState = CursorLockMode.Confined; 
+
+    _playerController = GetComponent<CharacterController>(); 
+    currentJumpSpeed = jumpSpeed;  
+ 
+     _playerController.enabled = false; 
+     
+     transform.parent.transform.position += new Vector3(Random.Range(15f, 1f),0,Random.Range(15f, 1f)); 
+ 
+     _playerController.enabled = true; 
+} 
+```
+
+Once the update starts we grab what direction the player should walk the vector2 comes from the Unity Input Sytem witch looks at either WASD or the right stick on a controller
+<br />
+
+then we do the same for the camera but that looks at the right stick or mouse input and we multiple it so we can control the sensitivity
+<br /> 
+
+then we check if jump is 1 wich means that either space or the A button(down on the right button group) has been pressed
+<br />
+
+
+
+Player movement is pretty simple it uses the character controller to move around with the in build function ```_playerController.Move(totalSpeed * Time.deltaTime * move); ``` totaalspeed is
+
+
+```ruby
+ void Update()
+    {
+        Vector2 moveValue = _moveAction.ReadValue<Vector2>();
+        Vector2 lookValue = _lookAction.ReadValue<Vector2>() * lookSens;
+        bool jumpValue = _jumpAction.ReadValue<float>() == 1;
+
+        var totalSpeed = _sprintAction.IsPressed() ? speed + sprintMult : speed;
+        
+
+        move = transform.right * moveValue.x + transform.forward * moveValue.y;
+       
+        _playerController.Move(totalSpeed * Time.deltaTime * move);
+       
+        Vector3 rotationEulerAngles = transform.rotation.eulerAngles;
+        rotationEulerAngles = new Vector3(0, rotationEulerAngles.y + lookValue.x, 0);
+
+        transform.rotation = Quaternion.Euler(rotationEulerAngles);
+
+        if (Isgrounded())
+        {
+            _velocity.y = -2;
+        }
+
+        if (jumpValue && Isgrounded())
+        {
+            _velocity.y = Mathf.Sqrt(currentJumpSpeed * -2f * gravity);
+        }
+        
+        _velocity.y += gravity * Time.deltaTime;
+        _playerController.Move(_velocity * Time.deltaTime);
+    }
+```
