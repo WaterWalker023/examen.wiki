@@ -1,3 +1,5 @@
+Dit is onze functioneel ontwerp.
+
 Samen met je medespeler ga je potions maken. Je krijgt potion orders binnen van klanten, dit zie je rechtsboven in je scherm. In het vakje zie je een aantal ingrediënten die je moet pakken, rechts van je ingrediënten zie je hoeveel je ervan moet hebben. Bijvoorbeeld je moet een wortel pakken en een paddenstoel, rechts van de ingrediënt zie je hoeveel. Dus 2 wortels en 1 paddenstoel.
 
 ![image](https://github.com/user-attachments/assets/09051ec4-fa2c-4bba-83c4-edbcbe973fae)
