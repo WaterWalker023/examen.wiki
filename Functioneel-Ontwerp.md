@@ -3,6 +3,7 @@ Dit is onze functioneel ontwerp.
 - Game
   - Concept
   - Final product
+  - Gameplay
 
 ## Concept
 
@@ -25,3 +26,29 @@ Rechts van de ingredienten staat er hoeveel je ervan nodig hebt. Samen gaan jull
 De pijl wijst naar de dichstbijzijnde ingredienten, dus volg de pijl. Maar kijk uit want jullie hebben maar een bepaald aantal tijd voordat jullie mislukt hebben. De tijd die je hebt staat onderaan de order lijst, wanneer deze 0 is eindigt de game. Jullie kunnen je tijd verlengen door ingredienten orders te vervullen.
 
 Ook moet je uitkijken voor ratten die rondlopen, zij eten graag een fairy op met wat voor ingredient ze vasthouden. Maar ratten houden niet van uien en voor jullie huis ligt een rij aan uien. De ratten zullen hier niet voorbij komen, van de rij uien aan de kant van jullie huis zijn jullie veilig.
+
+## Gameplay
+
+In de diagram hieronder zie je de gameplay loop van Sprout Scouts.
+
+```mermaid
+graph LR;
+    A1([Start Game])-->A2((Game starts))-->A3[Spawn point players]-->A4[Players re-spawn in-game]-->A5[[Players receive first order]]-->A6[Players search for the ingredient needed for order]-->A7@{ shape: lean-r, label: Pick up ingredient }-->A8@{ shape: lean-r, label: Deliver ingredient }-->A9[Have all ingredients been delivered?]--> G1 & G3;
+
+    B1[(Order System)]-->B2((Order))-->B3{{Is this the first order of the game?}}--> C1 & C3;
+
+    C1@{shape: diamond, label: Yes}-->C2[Give players tutorial order]-->A5;
+
+    C3@{shape: diamond, label: No}-->C4[Give players regular randomized order]-->A10;
+
+    D1@{ shape: odd, label: Enemy }-->A2-->D3@{ shape: hex, label: Enemy walks around }-->D4@{ shape: hex, label: Does enemy see player? }--> F1 & F3;
+    
+    F1@{shape: diamond, label: Yes}-->F2[Enemy chases player they see]-->F4[Does enemy catch the player?]--> E1 & E4;
+    F3@{shape: diamond, label: No}-->D3;
+
+    E1@{shape: diamond, label: Yes}-->E2[Kills the player]-->E3[Player that got killed respawns]-->E5 & A3;
+    E4@{shape: diamond, label: No}-->E5[Enemy checks his surroundings]-->D4;
+
+    G1@{shape: diamond, label: Yes}-->G2[Adds time to timer]-->A10[[Players receive new regular randomized order]]-->A6;
+    G3@{shape: diamond, label: No}-->A6;
+```
