@@ -19,7 +19,7 @@ De game zal eindigen op 2 manieren. 1: Jijzelf stopt de game met je medespeler, 
 
 ## Final product
 
-Aan het begin van de game spawn jij in samen met je medespeler. In het midden van jouw scherm staat er een order lijst met je ingredienten. \
+Aan het begin van de game spawn jij in samen met je medespeler. In het midden van jouw scherm staat er een order lijst met je ingredienten.
 Rechts van de ingredienten staat er hoeveel je ervan nodig hebt. Samen gaan jullie met behulp van de pijl die boven de spelers hanght opzoek naar ingredienten.
 
 De pijl wijst naar de dichstbijzijnde ingredienten, dus volg de pijl. Maar kijk uit want jullie hebben maar een bepaald aantal tijd voordat jullie mislukt hebben. De tijd die je hebt staat onderaan de order lijst, wanneer deze 0 is eindigt de game. Jullie kunnen je tijd verlengen door ingredienten orders te vervullen.
