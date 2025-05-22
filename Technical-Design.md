@@ -253,27 +253,29 @@ private void CheckIngredient(Collision other)
 
 With an else if statement ```else if (!other.gameObject.CompareTag(ingredientsTags[i]))``` we check if you deliver an object that does not have an tag of the ingredients list, if that is true then that object will be destroyed ```Destroy(other.gameObject);```.
 
-# Player 
+# Player
 
-we decide to use unitys new Input System for the player because it could handle both controller and mouse & keyboard. 
+We decided to use Unity's new **Input System** for the player because it can handle both controller and mouse & keyboard inputs simultaneously.
 
-## Player Movement 
+## Player Movement
 
-The Start function for Player Movment is a bit big but that is because we need to bind all the Input System actions that are needed. 
+### Start
+
+The `Start()` function for player movement is a bit large, but that’s because we need to bind all the necessary Input System actions.
 <br />
 
-then we locked the cursor the the game window so that you cant click out of it
-and we get a reference to the CharacterController this is so that we can actually move the player. 
+We then lock the cursor to the game window to prevent the player from clicking outside of it, and we get a reference to the `CharacterController` so we can move the player.
 <br />
 
-we found a issues with the way we where spawning player causing them to end up in side of each other this was because the CharacterController was keeping the pos of the player to 0,0,0 to fix this we turn of CharacterController set the pos with in a random range and then turn it on again.
- 
-```ruby
+We encountered an issue where players would spawn inside each other. This happened because the `CharacterController` was keeping the player's position at `(0, 0, 0)`. 
+To fix this, we disable the controller, set the player’s position within a random range, and then re-enable it.
+
+```csharp
 void Start() 
 { 
-    _inputActionAsset = GetComponent().actions; 
-    _playerInputMap = _inputActionAsset.FindActionMap("PLayer"); 
-  
+    _inputActionAsset = GetComponent<PlayerInput>().actions; 
+    _playerInputMap = _inputActionAsset.FindActionMap("Player"); 
+
     _moveAction = _playerInputMap.FindAction("Move"); 
     _sprintAction = _playerInputMap.FindAction("Sprint"); 
     _lookAction = _playerInputMap.FindAction("Look"); 
@@ -283,59 +285,93 @@ void Start()
 
     _playerController = GetComponent<CharacterController>(); 
     currentJumpSpeed = jumpSpeed;  
- 
-     _playerController.enabled = false; 
-     
-     transform.parent.transform.position += new Vector3(Random.Range(15f, 1f),0,Random.Range(15f, 1f)); 
- 
-     _playerController.enabled = true; 
-} 
+
+    _playerController.enabled = false; 
+    transform.parent.transform.position += new Vector3(Random.Range(1f, 15f), 0, Random.Range(1f, 15f)); 
+    _playerController.enabled = true; 
+}
 ```
 
-Once the update starts we grab what direction the player should walk the vector2 comes from the Unity Input Sytem witch looks at either WASD or the right stick on a controller
+---
+
+### Update
+
+In the `Update()` function:
+
+We get the movement direction from the Input System. The `Vector2` comes from WASD keys or the left stick on a controller.
 <br />
 
-then we do the same for the camera but that looks at the right stick or mouse input and we multiple it so we can control the sensitivity
+Similarly, we get camera input from the right stick or the mouse, then multiply it to adjust sensitivity.
+<br />
+
+We check if `jump` is active (i.e., if the space bar or the A button was pressed).
+`totalSpeed` was originally intended to be used for sprinting (by adding a sprint multiplier), but we decided not to include sprinting and simply increased the base movement speed.
+<br />
+
+Initially, we had an issue where rotating the camera didn’t affect movement direction. For example, even if the camera was rotated 90 degrees, the player still moved as if it were at 0 degrees. 
+The fix was to use the current `transform.right` and `transform.forward` vectors, and multiply them by the corresponding move values from the Input System, then combine them.
+<br />
+
+Player movement is handled with Unity's built-in `.Move()` function:
+
+```csharp
+_playerController.Move(totalSpeed * Time.deltaTime * move);
+```
+
+Camera movement is simpler in this script because it only handles one axis. the other axis is handled by the Cinemachine. That’s why we only take the X-axis from the `lookValue`. 
+We apply this via Euler angles for better control.
 <br /> 
 
-then we check if jump is 1 wich means that either space or the A button(down on the right button group) has been pressed
+Gravity needed to be custom-added because `CharacterController` doesn’t support it, and using a `Rigidbody` doesn’t work well alongside it.
 <br />
 
+In the first version, gravity compounded over time, making it stronger the longer the game ran. We fixed this by resetting the Y velocity to -2 when the player is grounded. 
+When the jump button is pressed, we calculate the upward force using the formula:
 
+```Mathf.Sqrt(currentJumpSpeed * -2f * gravity)```
 
-Player movement is pretty simple it uses the character controller to move around with the in build function ```_playerController.Move(totalSpeed * Time.deltaTime * move); ``` totaalspeed is
+Finally, we apply gravity and move the player using the velocity.
 
+```csharp
+void Update()
+{
+    Vector2 moveValue = _moveAction.ReadValue<Vector2>();
+    Vector2 lookValue = _lookAction.ReadValue<Vector2>() * lookSens;
+    bool jumpValue = _jumpAction.ReadValue<float>() == 1;
 
-```ruby
- void Update()
+    var totalSpeed = speed; // sprint removed, keeping only base speed
+
+    move = transform.right * moveValue.x + transform.forward * moveValue.y;
+    _playerController.Move(totalSpeed * Time.deltaTime * move);
+
+    Vector3 rotationEulerAngles = transform.rotation.eulerAngles;
+    rotationEulerAngles = new Vector3(0, rotationEulerAngles.y + lookValue.x, 0);
+    transform.rotation = Quaternion.Euler(rotationEulerAngles);
+
+    if (IsGrounded())
     {
-        Vector2 moveValue = _moveAction.ReadValue<Vector2>();
-        Vector2 lookValue = _lookAction.ReadValue<Vector2>() * lookSens;
-        bool jumpValue = _jumpAction.ReadValue<float>() == 1;
-
-        var totalSpeed = _sprintAction.IsPressed() ? speed + sprintMult : speed;
-        
-
-        move = transform.right * moveValue.x + transform.forward * moveValue.y;
-       
-        _playerController.Move(totalSpeed * Time.deltaTime * move);
-       
-        Vector3 rotationEulerAngles = transform.rotation.eulerAngles;
-        rotationEulerAngles = new Vector3(0, rotationEulerAngles.y + lookValue.x, 0);
-
-        transform.rotation = Quaternion.Euler(rotationEulerAngles);
-
-        if (Isgrounded())
-        {
-            _velocity.y = -2;
-        }
-
-        if (jumpValue && Isgrounded())
-        {
-            _velocity.y = Mathf.Sqrt(currentJumpSpeed * -2f * gravity);
-        }
-        
-        _velocity.y += gravity * Time.deltaTime;
-        _playerController.Move(_velocity * Time.deltaTime);
+        _velocity.y = -2;
     }
+
+    if (jumpValue && IsGrounded())
+    {
+        _velocity.y = Mathf.Sqrt(currentJumpSpeed * -2f * gravity);
+    }
+
+    _velocity.y += gravity * Time.deltaTime;
+    _playerController.Move(_velocity * Time.deltaTime);
+}
+```
+
+---
+
+### Functions
+
+The `IsGrounded()` function returns true if the CheckSphere overlaps a specific layer in Unity. In our case, it’s the Terrain layer.
+
+```csharp
+private bool IsGrounded()
+{
+    return Physics.CheckSphere(transform.position - groundCheck, groundCheckSize, groundLayerMask);
+}
 ```
