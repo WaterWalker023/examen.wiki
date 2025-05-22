@@ -63,6 +63,9 @@ graph LR;
     
     K1@{ shape: notch-pent, label: Yes }-->A1;
     K3@{shape: diamond, label: No}-->J1;
+
+    L1@{ shape: delay, label: Arrow guide}-->L2[Arrow guides player to closest ingredient]-->A6;
+    L1-->L3[Arrow guides players back to home to deliver ingredient]-->A8;
 ```
 
 ## Gameplay video
