@@ -1,5 +1,5 @@
 This is the technical design document for Sprout Scouts
-
+```h```
 - Gameplay
   - Order system
 
@@ -32,3 +32,6 @@ private void SelectedOrder()
         RandomizeOrder();
     }
 ```
+
+In the ```SwitchOrder(selectedOrders)``` function we have an list of texts that we go through with an for loop.
+In that for loo
