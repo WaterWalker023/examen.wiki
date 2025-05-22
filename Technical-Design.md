@@ -1,4 +1,4 @@
-This is the techni
+This is the technical design document for 
 
 # Order system
 We wanted for the player an order system so that they know which ingredients they needed to get and how many.
