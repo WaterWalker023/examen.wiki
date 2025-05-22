@@ -27,13 +27,13 @@ De pijl wijst naar de dichstbijzijnde ingredienten, dus volg de pijl. Maar kijk 
 
 Ook moet je uitkijken voor ratten die rondlopen, zij eten graag een fairy op met wat voor ingredient ze vasthouden. Maar ratten houden niet van uien en voor jullie huis ligt een rij aan uien. De ratten zullen hier niet voorbij komen, van de rij uien aan de kant van jullie huis zijn jullie veilig.
 
-## Gameplay
+## Game gameplay diagram
 
 In de diagram hieronder zie je de gameplay loop van Sprout Scouts.
 
 ```mermaid
 graph LR;
-    A1([Start Game])-->A2((Game starts))-->A3[Spawn point players]-->A4[Players re-spawn in-game]-->A5[[Players receive first order]]-->A6[Players search for the ingredient needed for order]-->A7@{ shape: lean-r, label: Pick up ingredient }-->A8@{ shape: lean-r, label: Deliver ingredient }-->A9[Have all ingredients been delivered?]--> G1 & G3;
+    A1([Start Game])-->A2((Game starts))-->A3[Spawn point players]-->A4[Players re-spawn in-game]-->A5[[Players receive new order]]-->A6[Players search for the ingredient needed for order]-->A7@{ shape: lean-r, label: Pick up ingredient }-->A8@{ shape: lean-r, label: Deliver ingredient }-->A9[Have all ingredients been delivered?]--> G1 & G3;
 
     B1[(Order System)]-->B2((Order))-->B3{{Is this the first order of the game?}}--> C1 & C3;
 
@@ -51,4 +51,20 @@ graph LR;
 
     G1@{shape: diamond, label: Yes}-->G2[Adds time to timer]-->A10[[Players receive new regular randomized order]]-->A6;
     G3@{shape: diamond, label: No}-->A6;
+ 
+    G2-->H1@{ shape: trap-t, label: Timer }-->H2[Is the timer 0?]--> I1 & I3;
+
+    I1@{shape: diamond, label: Yes}-->I2([Game Ends])--> J1 & J3;
+    I3@{shape: diamond, label: No}-->I4[Timer continues to count down]-->H2;
+
+    J1@{ shape: notch-pent, label: Quit Game }-->J2[Exit game]
+    J3@{shape: diamond, label: No}-->J4[Go back to start screen]-->J5[Start game?]--> K1 & K3;
+    
+    K1@{ shape: notch-pent, label: Yes }-->A1;
+    K3@{shape: diamond, label: No}-->J1;
 ```
+
+## Game gameplay video
+
+Hieronder zie je een video van de gameplay loop van Sprout Scouts. \
+(video)
