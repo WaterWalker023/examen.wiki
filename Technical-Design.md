@@ -375,3 +375,69 @@ private bool IsGrounded()
     return Physics.CheckSphere(transform.position - groundCheck, groundCheckSize, groundLayerMask);
 }
 ```
+## PickUp
+
+**Pickup** is a multi-part system that enables the player to pick up ingredients.
+
+### Start
+
+The `Start()` function is similar to the one in `PlayerMovement`, which is intentional due to shared behavior of setting the refs for InputHandeler.
+
+---
+
+### Update
+
+In the `Update()` function:
+
+First, we check if the player is holding an object and has pressed the throw button. If so, we call `StartCoroutine(DelayAction(1));`. 
+<br />
+
+This function retrieves the `IInteractable` component from the held item, waits for the specified delay, and then calls the `PutDown` method from the `IInteractable` interface.
+Afterward, we clear the data referencing the held object.
+<br />
+
+Then, using `OverlapCapsule`, we check for any interactable items within the defined layer.
+<br />
+
+If we detect something to pick up and the player isn't currently holding anything, we:
+Retrieve the `IInteractable` component from the first found collider.
+If the component exists and the pickup button is pressed, we call the `Interact` function on the `IInteractable`, and update our references to reflect the object now being held.
+
+```csharp
+void Update()
+{
+    if (_isHoldingObject && _throwAction.WasPerformedThisFrame())
+    {
+        StartCoroutine(DelayAction(1));
+
+        _isHoldingObject = false;
+        _holdingObject = null;
+    }
+
+    _numFound = Physics.OverlapCapsuleNonAlloc(startCapsule.transform.position, endCapsule.transform.position, radiusCapsule, _colliders, overlapLayer);
+    if (_numFound > 0 && !_holdingObject)
+    {
+        var interactable = _colliders[0].GetComponent<IInteractable>();
+        if (interactable != null && _interactAction.WasPressedThisFrame())
+        {
+            interactable.Interact(this, gameObject);
+            _isHoldingObject = true;
+            _holdingObject = _colliders[0].gameObject;
+        }
+    }
+}
+```
+---
+
+### Functions
+
+The `DelayAction()` coroutine simply delays the `PutDown` function call:
+
+```csharp
+IEnumerator DelayAction(float time)
+{
+    var interactable = _holdingObject.GetComponent<IInteractable>();
+    yield return new WaitForSeconds(time);
+    interactable.PutDown(this, gameObject);
+}
+```
