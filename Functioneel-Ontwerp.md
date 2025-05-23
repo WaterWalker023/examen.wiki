@@ -9,6 +9,7 @@ Dit is onze functioneel ontwerp.
     - Order systeem diagram
     - Arrow guide diagram
     - Timer diagram
+  - In-game UI
   - Gameplay video
 
 ## Concept
@@ -111,6 +112,20 @@ graph LR;
     D1@{ shape: notch-pent, label: Start game }-->A1;
     D3@{shape: diamond, label: Quit game }-->J1;
 ```
+
+## In game UI
+
+Hierbij laat ik je de UI zien van onze game. Hiermee zal ik je vertellen wat alles betekent en hoe het eruit ziet.
+
+Hieronder zie je de start screen van onze game, daarbij zie je een knop waarmee je de game start en een knop waarmee je de game stopt en eindigt.
+![StartScreen](https://github.com/user-attachments/assets/646e6f04-5e2f-4472-af1b-80a44216ac60)
+
+Als je op de start knop drukt gaat de game beginnen. Zodra je in de game spawned krijg je samen met je medespeler je 1e order, in de foto hieronder zie je hoe dat eruit ziet. In het midden van je scherm zie je alle soorten ingredienten die je kan krijgen voor orders.
+
+![TutorialOrder](https://github.com/user-attachments/assets/03843154-1f12-4ad8-a9b6-791a987574a7)
+Sinds dit jullie 1e order is van de game krijg je altijd dat als 1e order dat jullie 1 stukje ui moet pakken en leveren bij het object waar "Items Here" staat. Wanneer je de ui hebt afgeleverd bij "Items Here" krijgen jullie een normale random order die jullie dan moeten inleveren. \
+Dit kan heel erg verschillen sinds het gemaakt op random is. In de foto hieronder als voorbeeld kregen wij dat wij 3 stukjes sla moesten pakken.
+![RegularOrder](https://github.com/user-attachments/assets/864f139b-0b97-4631-a75f-588276931081)
 
 ## Gameplay video
 
