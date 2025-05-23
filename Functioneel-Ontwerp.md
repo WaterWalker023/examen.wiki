@@ -123,11 +123,12 @@ Hieronder zie je de start screen van onze game, daarbij zie je een knop waarmee 
 Als je op de start knop drukt gaat de game beginnen. Zodra je in de game spawned krijg je samen met je medespeler je 1e order, in de foto hieronder zie je hoe dat eruit ziet. In het midden van je scherm zie je alle soorten ingredienten die je kan krijgen voor orders.
 
 ![TutorialOrder](https://github.com/user-attachments/assets/03843154-1f12-4ad8-a9b6-791a987574a7)
-Sinds dit jullie 1e order is van de game krijg je altijd dat als 1e order dat jullie 1 stukje ui moet pakken en leveren bij het object waar "Items Here" staat. Wanneer je de ui hebt afgeleverd bij "Items Here" krijgen jullie een normale random order die jullie dan moeten inleveren. \
+Sinds dit jullie 1e order is van de game krijg je altijd dat als 1e order dat jullie 1 stukje ui moet pakken en leveren bij het object waar "Items Here" staat. Wanneer je de ui hebt afgeleverd bij "Items Here" krijgen jullie een normale random order die jullie dan moeten inleveren.
 Dit kan heel erg verschillen sinds het gemaakt op random is. In de foto hieronder als voorbeeld kregen wij dat wij 3 stukjes sla moesten pakken.
 ![RegularOrder](https://github.com/user-attachments/assets/864f139b-0b97-4631-a75f-588276931081)
 
 ## Gameplay video
 
-Hieronder zie je een video van de gameplay loop van Sprout Scouts. \
-(video)
+In de link hieronder kan je meerdere playtest gameplay footage bekijken van onze game in early en late build. \
+[**Playtest gameplay footage**](https://drive.google.com/drive/folders/1JiFm2vFUASRPaOONVZ2S48C3mLuAQz-r?usp=sharing)
+<br />
