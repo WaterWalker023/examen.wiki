@@ -41,55 +41,76 @@ In de diagram hieronder zie je de gameplay loop van Sprout Scouts.
 
 ```mermaid
 graph LR;
-    A1([Start Game])-->A2((Game starts))-->A3[Spawn point players]-->A4[Players re-spawn in-game]-->A5[[Players receive new order]]-->A6[Players search for the ingredient needed for order]-->A7@{ shape: lean-r, label: Pick up ingredient }-->A8@{ shape: lean-r, label: Deliver ingredient }-->A9[Have all ingredients been delivered?]--> G1 & G3;
+    A1([Start Game])-->A2((Game starts))-->A3[Spawn point players]-->A4[Players re-spawn in-game]-->A5[[Players receive new order]]-->A6[Players search for the ingredient needed for order]-->A7@{ shape: lean-r, label: Pick up ingredient }-->A8@{ shape: lean-r, label: Deliver ingredient }-->A9[Have all ingredients been delivered?]--> B1 & B3;
 
-    B1[(Order System)]-->B2((Order))-->B3{{Is this the first order of the game?}}--> C1 & C3;
-
-    C1@{shape: diamond, label: Yes}-->C2[Give players tutorial order]-->A5;
-
-    C3@{shape: diamond, label: No}-->C4[Give players regular randomized order]-->A10;
-
-    D1@{ shape: odd, label: Enemy }-->A2-->D3@{ shape: hex, label: Enemy walks around }-->D4@{ shape: hex, label: Does enemy see player? }--> F1 & F3;
-    
-    F1@{shape: diamond, label: Yes}-->F2[Enemy chases player they see]-->F4[Does enemy catch the player?]--> E1 & E4;
-    F3@{shape: diamond, label: No}-->D3;
-
-    E1@{shape: diamond, label: Yes}-->E2[Kills the player]-->E3[Player that got killed respawns]-->E5 & A3;
-    E4@{shape: diamond, label: No}-->E5[Enemy checks his surroundings]-->D4;
-
-    G1@{shape: diamond, label: Yes}-->G2[Adds time to timer]-->A10[[Players receive new regular randomized order]]-->A6;
-    G3@{shape: diamond, label: No}-->A6;
- 
-    G2-->H1@{ shape: trap-t, label: Timer }-->H2[Is the timer 0?]--> I1 & I3;
-
-    I1@{shape: diamond, label: Yes}-->I2([Game Ends])--> J1 & J3;
-    I3@{shape: diamond, label: No}-->I4[Timer continues to count down]-->H2;
-
-    J1@{ shape: notch-pent, label: Quit Game }-->J2[Exit game]
-    J3@{shape: diamond, label: No}-->J4[Go back to start screen]-->J5[Start game?]--> K1 & K3;
-    
-    K1@{ shape: notch-pent, label: Yes }-->A1;
-    K3@{shape: diamond, label: No}-->J1;
-
-    L1@{ shape: delay, label: Arrow guide}-->L2[Arrow guides player to closest ingredient]-->A6;
-    L1-->L3[Arrow guides players back to home to deliver ingredient]-->A8;
+    B1@{ shape: stadium, label: Yes }-->B2[Add time to timer]-->A5;
+    B3@{ shape: stadium, label: No }-->A6;
 ```
 
 ### Enemy diagram
 
 Enemy diagram hier
 
+```mermaid
+graph LR;
+    A1@{ shape: odd, label: Enemy }-->C1-->A2@{ shape: hex, label: Enemy walks around }-->A3@{ shape: hex, label: Does enemy see player? }--> B1 & B3;
+    
+    B1@{shape: diamond, label: Yes}-->B2[Enemy chases player they see]-->B4[Does enemy catch the player?]--> E1 & E4;
+    B3@{shape: diamond, label: No}-->A2;
+
+    E1@{shape: diamond, label: Yes}-->E2[Kills the player]-->E3[Player that got killed respawns]-->E5;
+    E4@{shape: diamond, label: No}-->E5[Enemy checks his surroundings]-->A3;
+
+    C1((Game starts));
+```
+
 ### Order systeem diagram
 
 Order systeem diagram hier
 
+```mermaid
+graph LR;
+    A1((Game starts))-->A2[Players receive new order]-->A3[Players complete order]-->B3;
+
+    B1[(Order System)]-->B2((Order))-->B3{{Is this the first order of the game?}}--> C1 & C3;
+
+    C1@{shape: diamond, label: Yes}-->C2[Give players tutorial order]-->A2;
+
+    C3@{shape: diamond, label: No}-->C4[Give players regular randomized order]-->A2;
+```
+
 ### Arrow guide diagram
 
 Arrow guide diagram hier
+```mermaid
+graph LR;
+    A1((Game starts))-->A2[Players spawn in]-->A3[Players receive order]-->A4[Players search for ingredient]-->A5[Players found ingredient and pick it up]-->A7[Players deliver it]-->A4 & B2;
+
+    B1@{ shape: delay, label: Arrow guide}-->B2[Arrow guides player to closest ingredient]-->A4;
+    B1-->B4[Arrow guides players back to home to deliver ingredient]-->A5;
+```
 
 ### Timer diagram
 
 Timer diagram hier
+```mermaid
+graph LR;
+    A1((Game starts))-->
+ 
+    B1@{ shape: trap-t, label: Timer }-->B2[Timer is counting down]-->B3[Is the timer 0?]--> C1 & C3;
+
+    C1@{shape: diamond, label: Yes}-->C2([Game Over])-->C5[Back to start screen or quit game?]--> J1 & J3;
+    C3@{shape: diamond, label: No}-->C4[Timer continues to count down]-->B2;
+
+    J1@{ shape: notch-pent, label: Quit Game }-->J2[Exit game]
+    J3@{shape: diamond, label: Back to start screen}-->J4[Goes back to start screen]-->J5[In start screen]-->J6[Start game?]--> K1 & K3;
+
+    K1@{ shape: notch-pent, label: Yes }-->A1;
+    K3@{shape: diamond, label: No}-->K4[Remain in start screen]-->K5[Start game or quit game?]--> D1 & D3;
+
+    D1@{ shape: notch-pent, label: Start game }-->A1;
+    D3@{shape: diamond, label: Quit game }-->J1;
+```
 
 ## Gameplay video
 
