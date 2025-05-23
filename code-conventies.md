@@ -426,17 +426,3 @@ Twijfel je hoe je iets laat voldoen aan het open/closed principe? Laat het weten
 Classes, interfaces en dictionaries helpen bij het voldoen aan het open/closed principe.
 
 Zie hieronder voor handige presentaties die je wat uitleggen over dit soort onderwerpen.
-
-# Presentaties
-
-Om presentaties te kunnen bekijken op SRC Review moet je je eerst aanmelden. Log in met je GitHub gegevens.
-Vervolgens wordt er om een code gevraagd. Jullie kunnen je aanmelden als student. Gebruik daarvoor deze code: 5840246412acdbba75ea6b4c
-
-Je kunt naar de volgende/vorige slide met de pijltjes toetsen.
-
-Open closed principe: http://staging.srcreview.com/#!/presentations/5e7b60ee15943536df633cb3
-
-Dictionaries (basis): http://staging.srcreview.com/#!/presentations/5e787ecf15943536df63309a
-
-Dictionaries (how to): http://staging.srcreview.com/#!/presentations/5e81a1bb15943536df634a22
-
