@@ -4,6 +4,8 @@ Dit is onze functioneel ontwerp van de game Sprout Scouts.
   - Doelgroep
   - Game doel
   - Controls
+    - Muis en keyboard
+    - Controller
   - Concept
   - Final product
   - Diagrammen
