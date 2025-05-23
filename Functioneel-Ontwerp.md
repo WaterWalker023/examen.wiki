@@ -21,7 +21,7 @@ Deze game is gemaakt voor een brede doelgroep (12-90 jaar).
 
 ## Game Doel
 
-Het doel van de game is om met z'n tweeën de orders die jullie binnenkrijgen te vervullen. Ontwijk de ratten die jullie graag willen opeten. \
+Het doel van de game is om met z'n tweeën de orders die jullie binnenkrijgen te vervullen. Ontwijk de ratten die jullie graag willen opeten.
 De game heeft mechanics die mensen gemakkelijk kunnen oppaken zodat ze snel samen een leuk en kort spel kunnen spelen.
 
 ## Controls
