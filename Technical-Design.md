@@ -441,3 +441,101 @@ IEnumerator DelayAction(float time)
     interactable.PutDown(this, gameObject);
 }
 ```
+
+# PickUp
+
+**Pickup** is a multi-part system that enables the player to pick up ingredients.
+
+## IInteractable
+This is an interface that all pickup scripts extend from. It includes a string to keep track of what the interaction is.
+<br />
+
+The two public bool methods ensure that every extension implements consistent functionality.
+
+```csharp
+public interface IInteractable
+{
+    public string InteractionPrompt { get; }
+
+    public bool Interact(PlayerPickup interactor, GameObject player);
+
+    public bool PutDown(PlayerPickup interactor, GameObject player);
+}
+```
+
+## SinglePickup
+is an implementation of the IInteractable interface for objects that a single player can pick up.
+<br />
+
+### Start
+
+The `Start()` function simply gets the a ref to the `Rigidbody` and `ParticleSystem` components.
+
+```csharp
+    private void Start()
+    {
+        _rigidbody = GetComponent<Rigidbody>();
+        _vfx = GetComponentInChildren<ParticleSystem>();
+    }
+```
+
+---
+
+### Functions
+
+In the `Interact()` function:
+We turn off the glow effect.
+<br />
+
+Set the item's parent to the player and position it at the player's carry point so it moves with them.
+<br />
+
+Freeze the Rigidbody to prevent the item from falling.
+<br />
+
+Mark the item as being held.
+```csharp
+public bool Interact(PlayerPickup interactor, GameObject player)
+    {
+        _vfx.gameObject.SetActive(false);
+        
+        transform.SetParent(player.transform);
+        transform.position = interactor.carryPoint.transform.position;
+        transform.rotation = new Quaternion(0, 0, 0,0);
+        
+        _rigidbody.constraints = RigidbodyConstraints.FreezeAll;
+        _isBeingHeld = true;
+        return true;
+    }
+```
+---
+In the `PutDown()` function
+we do the opposite of ``Interact()``:
+<br />
+
+Turn the glow back on.
+<br />
+
+Detach the item from the player.
+<br />
+
+Re-enable the Rigidbody physics.
+<br />
+
+Apply upward and forward forces to simulate a throw.
+<br />
+
+Mark the item as no longer being held.
+
+```csharp
+public bool PutDown(PlayerPickup interactor,GameObject player)
+    {
+        _vfx.gameObject.SetActive(true);
+        _rigidbody.constraints = RigidbodyConstraints.None;
+        transform.parent = null;
+        _rigidbody.AddForce(player.transform.up*interactor.upThrowForce);
+        _rigidbody.AddForce(player.transform.forward*interactor.horizontalThrowForce);
+        _isBeingHeld = false;
+        return true;
+    }
+```
