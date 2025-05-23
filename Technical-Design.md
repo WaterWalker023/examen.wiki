@@ -11,7 +11,7 @@ This is the technical design document for Sprout Scouts
 At the start of the game we give the 4th ingredient an number as part of an tutorial. \
 We set this by giving the current order number 4 a number ```currentOrders[3] = 1;```. We then update the text so that it is displayed in game ```orderTexts[3].text = currentOrders[3].ToString(": " + currentOrders[3]);```.
 
-```ruby
+```C#
 void Start()
     {
         currentOrders[3] = 1;
@@ -26,7 +26,7 @@ If that is true then we call the ```tutorialOrder();``` function.
 
 In this function we check if the 4th number we set at the start is equal to 0 ```if (currentOrders[3] == 0)```, when that turns true it will set the boolean ```tutorialCompleted``` true.
 
-```ruby
+```C#
 private void tutorialOrder()
     {
         if (currentOrders[3] == 0)
@@ -42,7 +42,7 @@ Which will start a process that will create our next order.
 This piece of code is sadly not used in the game but we are planning on using it in the end.
 We create an variable ```var ordersDone = 0;``` and then with an for loop ```for (int i = 0; i < currentOrders.Length; i++)``` we add all the amount of current orders to the ```ordersDone``` variable which works likes this in the background.
 
-```ruby
+```C#
 Carrot = 3;
 Lettuce = 1;
 Pumpkin = 2;
@@ -58,7 +58,7 @@ And lastly in the ```Update()``` we check with an if statement ```if (ordersComp
 
 We also check if time is equal to 0, if that is true then time will be set still with ```Time.timeScale = 0;```.
 
-```ruby
+```C#
 void Update()
     {
         if (!GameObject.FindWithTag("Canvas").GetComponent<MainMenu>().HasClicked) return;
@@ -89,7 +89,7 @@ void Update()
 We wanted for the player an order system so that they know which ingredients they needed to get and how many. \
 How the **Order System** works it that each time in the ```Update()``` the if statement ```ordersDone == 0``` it will then get the function ```OrderCompleted()```.
 
-```ruby
+```C#
 if (ordersDone == 0)
         {
             OrderCompleted();
@@ -112,7 +112,7 @@ In the ```OrderCompleted()``` function it will increase an integer for how many 
 
 In the ```SelectedOrder()``` function it will check if the ```orderSelected``` boolean is true. Since we put it on false now it won't continue, but we put it in this function back to true so the if statement will be true as well. It will then get an integer and give it an random number between two integers we give.
 
-```ruby
+```C#
 private void SelectedOrder()
     {
         if (orderSelected) return;
@@ -145,7 +145,7 @@ In that for loop we give the list ```orderTexts``` an random number between 0 an
 In another for loop ```for (int s = 0; s < orderTexts.Count; s++)``` we check what number all the texts got. If the number was 0, they are put on false which disables them. ```orderTexts[s].enabled = false;``` \
 In the ```else``` we say that the if the number is anything but 0, then those texts are put on true which enables them. ```orderTexts[s].enabled = true;```
 
-```ruby
+```C#
 private void SwitchOrder(int newOrder)
     {
         for (int s = 0; s < orderTexts.Count; s++)
@@ -178,7 +178,7 @@ In the event that all numbers are 0, the if statement ```if (totalOnOff == 0)```
 ## RandomizeOrder()
 
 We shall now go to the ```RandomizeOrder()``` function. In this function we give the ingredients that are chosen for example the carrot and pumpkin of earlier their amount that the player's need to get.
-```ruby
+```C#
 Carrot = 4;
 Pumpkin = 2;
 ```
@@ -191,7 +191,7 @@ Those that are not equal will receive their order amount with an random number b
 Then it will put the ```orderRandomized``` boolean true, meaning that it won't go through the for loop again because this if statement ```if (orderRandomized) return;``` is now true. \
 Then with this for loop ```for (int i = 0; i < orderTexts.Count; i++)``` it will give all the texts their number which is then displayed on screen with this ```orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);```.
 
-```ruby
+```C#
 private void RandomizeOrder()
     {
         if (orderRandomized) return;
@@ -223,7 +223,7 @@ And with ```else``` we say that if the current order number is higher then 0 low
 
 Then destroy the ingredient ```Destroy(other.gameObject);```, update the text of the ingredient ```orderTexts[i].text = currentOrders[i].ToString(": " + currentOrders[i]);``` and finally add extra time to the timer because you have delivered an ingredient ```GameObject.FindWithTag("Canvas").GetComponent<dayNightCycle>().GetTime += ingredientTimeAdd;```.
 
-```ruby
+```C#
 private void CheckIngredient(Collision other)
     {
         for (int i = 0; i < ingredientsTags.Length; i++)
@@ -270,7 +270,7 @@ We then lock the cursor to the game window to prevent the player from clicking o
 We encountered an issue where players would spawn inside each other. This happened because the `CharacterController` was keeping the player's position at `(0, 0, 0)`. 
 To fix this, we disable the controller, set the player’s position within a random range, and then re-enable it.
 
-```csharp
+```C#
 void Start() 
 { 
     _inputActionAsset = GetComponent<PlayerInput>().actions; 
@@ -314,7 +314,7 @@ The fix was to use the current `transform.right` and `transform.forward` vectors
 
 Player movement is handled with Unity's built-in `.Move()` function:
 
-```csharp
+```C#
 _playerController.Move(totalSpeed * Time.deltaTime * move);
 ```
 
@@ -332,7 +332,7 @@ When the jump button is pressed, we calculate the upward force using the formula
 
 Finally, we apply gravity and move the player using the velocity.
 
-```csharp
+```C#
 void Update()
 {
     Vector2 moveValue = _moveAction.ReadValue<Vector2>();
@@ -369,7 +369,7 @@ void Update()
 
 The `IsGrounded()` function returns true if the CheckSphere overlaps a specific layer in Unity. In our case, it’s the Terrain layer.
 
-```csharp
+```C#
 private bool IsGrounded()
 {
     return Physics.CheckSphere(transform.position - groundCheck, groundCheckSize, groundLayerMask);
@@ -403,7 +403,7 @@ If we detect something to pick up and the player isn't currently holding anythin
 Retrieve the `IInteractable` component from the first found collider.
 If the component exists and the pickup button is pressed, we call the `Interact` function on the `IInteractable`, and update our references to reflect the object now being held.
 
-```csharp
+```C#
 void Update()
 {
     if (_isHoldingObject && _throwAction.WasPerformedThisFrame())
@@ -433,7 +433,7 @@ void Update()
 
 The `DelayAction()` coroutine simply delays the `PutDown` function call:
 
-```csharp
+```C#
 IEnumerator DelayAction(float time)
 {
     var interactable = _holdingObject.GetComponent<IInteractable>();
