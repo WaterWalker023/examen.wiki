@@ -1,6 +1,9 @@
-Dit is onze functioneel ontwerp.
+Dit is onze functioneel ontwerp van de game Sprout Scouts.
 
 - Game
+  - Doelgroep
+  - Game doel
+  - Controls
   - Concept
   - Final product
   - Diagrammen
@@ -11,6 +14,34 @@ Dit is onze functioneel ontwerp.
     - Timer diagram
   - In-game UI
   - Gameplay video
+
+## Doelgroep
+
+Deze game is gemaakt voor een brede doelgroep (12-90 jaar).
+
+## Game Doel
+
+Het doel van de game is om met z'n tweeën de orders die jullie binnenkrijgen te vervullen. Ontwijk de ratten die jullie graag willen opeten. \
+De game heeft mechanics die mensen gemakkelijk kunnen oppaken zodat ze snel samen een leuk en kort spel kunnen spelen.
+
+## Controls
+
+### Met muis & keyboard
+Forward = W \
+Left = A \
+Right = D \
+Backward = S \
+Jump = Spacebar \
+Look around = Mouse movement \
+Pick Up = E \
+Throw = Left click
+
+### Met controller
+Movement = Linker stick \
+Jump = X knop \
+Look around = Rechter stick \
+Pick Up = Δ knop \
+Throw = Rechter trigger
 
 ## Concept
 
@@ -126,6 +157,8 @@ Als je op de start knop drukt gaat de game beginnen. Zodra je in de game spawned
 Sinds dit jullie 1e order is van de game krijg je altijd dat als 1e order dat jullie 1 stukje ui moet pakken en leveren bij het object waar "Items Here" staat. Wanneer je de ui hebt afgeleverd bij "Items Here" krijgen jullie een normale random order die jullie dan moeten inleveren.
 Dit kan heel erg verschillen sinds het gemaakt op random is. In de foto hieronder als voorbeeld kregen wij dat wij 3 stukjes sla moesten pakken.
 ![RegularOrder](https://github.com/user-attachments/assets/864f139b-0b97-4631-a75f-588276931081)
+
+Onder de order zie je een timer, die verteld hoeveel tijd jij nog hebt voor het einde van de game. Wanneer de timer 0 is eindigt de game.
 
 ## Gameplay video
 
