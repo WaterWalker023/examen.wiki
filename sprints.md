@@ -206,4 +206,64 @@ Woensdag einde dag playtest ready na de vakantie, zodat we kunnen gaan playteste
 Communicatie onder de dev gaat heel goed alleen met de artists gaat het een stuk minder. Hopen dat we dat kunnen verbeteren. Op github 
 hebben we vaak merge conflicts deze kosten best wel veel tijd om op te lossen. Dus meer zeggen met welke files je bezich bent.
  
+
+
+# Sprint review 3
+Feedback:
+
+* Goed geplaytest
+* Goed dat er grote veranderingen waren
+* Niks samen, Tweeën in een level
+* Geen fun
+* Leuke setting
+* Animatie aan het begin goed.
+* Waar is de vlinder?
+* Geen proof of concept
+* Mechanic waar je de andere nodig hebt.
+
+## Stel we hebben meer tijd hoe verwerken we de feedback
+We zouden de game meer fun maken door de 2 player pickup goed te implementeren.
+Op die manier heb je dan ook een samen werk mechanic. Ook zouden we de rat zo
+maken dat hij goed werkt. Door echt de verstop mechanics er in te hebben. Dat de rat
+ook echt van speler switcht als een speler zich verstopt. Ook dat er een overgooi
+mechanic komt. Dat de rat altijd op jouw afkomt als je een ingrediënt vast hebt. Dan
+moet je overgooien met de andere speler zodat de rat jouw niet opeet. We denken door
+deze mechanics toe te voegen. Dat het wel een leuk spel word met uitdagingen voor 2
+spelers in plaats van een 2 player solo ingrediënten oppakken. Met extra tijd zouden we
+ook een vlinder toevoegen.
+
+## Wat kon beter?
+De rat deed wat hij wilde, wat betekende dat hij niet goed functioneerde voor het doel
+van de game. Dit liet ons inzien dat we het project toch te laag hadden ingeschat en dat
+het veel meer werk vereiste dan verwacht. Dit kwam vooral terug in de gameplay, waarin
+nog veel cruciale elementen ontbraken.
+
+Een belangrijk gemis was de two player pick up, dit was juist het onderdeel dat onze
+game verbond met het samenwerkings element. Ook misten we hierdoor delen van de
+UI in de game en characters, omdat de focus lag op het oplossen van andere bugs.
+Een ander verbeterpunt dat we zelf hebben aangekaart, is dat onze conceptfase te lang
+duurde. Dit kwam vooral doordat we gewend zijn om langer te concepten voordat we
+starten, en omdat we het project te eenvoudig inschatte. Daarnaast zat er veel tijd in de
+documentatie, wat soms ook voor vertraging zorgde.
+
+Dit is hoe we de planning zouden willen doen volgende keer.
+
+* 1e week: concepten af
+* 2e week: blockout en naar de klant opsturen
+* 3e week: feedback verwerken van de klant en dan laten zien tijdens de sprint review.
+We hadden wat conflicten in het team wat ervoor zorgden dat we minder goed
+communiceerden. Waardoor we achter liepen in het concept waardoor er vertragingen
+waren.
+
+## Wat ging goed
+De communicatie en samenwerking in groepsverband verliepen beter dan in het begin.
+We raakten een paar keer gefrustreerd met elkaar, maar gelukkig gebeurde dit in de
+laatste weken niet meer. Als er problemen waren, kwamen we daar altijd samen uit en
+losten we deze op.
+
+Vanaf het begin hebben we een groot deel van onze werkzaamheden goed vastgelegd in
+de documentatie. Dit was een sterke keuze, aangezien we vooraf al verwachtten dat dit
+veel tijd zou kosten. Doordat we hier vroeg mee begonnen en er consequent aan
+werkten, hadden we in de laatste week helemaal geen stress over de documentatie. We
+waren namelijk altijd up to date.
   
