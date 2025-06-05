@@ -1,33 +1,33 @@
-## User test #1
+## User Test #1
 
-[footage](https://youtu.be/wLef0IBAE-s?si=Ip04xUqhoQ4h-x6P)
+[Footage](https://youtu.be/wLef0IBAE-s?si=Ip04xUqhoQ4h-x6P)
 
 - Kishan
     - Leeftijd 19
-    - game experience 5/5
+    - Game experience 5/5
 
 - Brenden
     - Leeftijd 27
     - Game experience 4/5
 
-### observaties
-- better duidelijk maken wie welke kant is
-- rat werkt niet lekker
-- andre rat ws weg?
-- delay throw
-- ratten lopen in elkaar vast
-- rat animaties blijft in lopen zitten
-- geen win condition
-- kan de rat iemand dooden--
-- stamina voor rennen misschien ook voor jump
-- je kan gewoon langs de rat lopen 
-- Veelte makkelijk de rat ontwijken
-- animatie van player jump moet naar loop inplaatst van bij het einde blijven
-- check waar je kan jumpen
+### Observaties
+- Beter duidelijk maken wie welke kant is.
+- Rat werkt niet lekker.
+- Andere rat is weg?
+- Delay throw.
+- Ratten lopen in elkaar vast.
+- Rat animaties blijft in lopen zitten.
+- Geen win condition.
+- Kan de rat iemand doden?
+- Stamina voor rennen misschien ook voor jump.
+- Je kan gewoon langs de rat lopen.
+- Veel te makkelijk de rat ontwijken.
+- Animatie van player jump moet naar loop inplaatst van bij het einde blijven.
+- Check waar je kan jumpen.
 
 
 
-### feedback
+### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***K*** - Wel goed, maar de rat is kapot\
    ***B*** -  Zonder win conditie liep de fun wel iets naar beneden, maar de ratten maken het spel wel geinig
@@ -67,22 +67,29 @@
    ***K*** - Sprint met stamina\
    ***B*** - Een win conditie
 
-## User test #2
+## User Test #2
 
-[footage](https://youtu.be/JK2cv8r3Ad0?si=VclZAqk1B6YRryMf)
+[Footage](https://youtu.be/JK2cv8r3Ad0?si=VclZAqk1B6YRryMf)
 
 - Nick
     - Leeftijd 20
-    - game experience 5/5
+    - Game experience 5/5
 
 - Bas
     - Leeftijd 19
     - Game experience 5/5
 
-### observaties
-dingen die we tijds de test hebben waargenomen
+### Observaties
+-Kan niet meerdere dingen oppakken.\
+-Niet duidelijk of je gedood bent door de rat.\
+-Ratten vallen je niet echt aan.\
+-Arrow wijst niet naar huidige ingredienten.\
+-Zit een delay in het gooien van een ingredient.\
+-Sommige objecten hebben geen collision tegen spelers.\
+-Kan niet springen als je op de ui staat.\
+-Rat kan je niet doden terwijl je springt.
 
-### feedback
+### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***N*** - Goed was erg leuk en de movement was prima maar zou het leuk vinden om te kunnen rennen en dat er een kleinere delay is op gooien\
    ***B*** - Ja best wel lachen
@@ -122,22 +129,22 @@ dingen die we tijds de test hebben waargenomen
    ***N*** - Ui voor controls en wat meer teamwork\
    ***B*** - Verbeterde movement
 
-## User test #3
+## User Test #3
 
-[footage](https://youtu.be/2gbNvSLRHME?si=VHyUG2bymgjRl8ez)
+[Footage](https://youtu.be/2gbNvSLRHME?si=VHyUG2bymgjRl8ez)
 
 - Phoenix
     - Leeftijd 19
-    - game experience 3/5
+    - Game experience 3/5
 
 - Boaz
     - Leeftijd 20
     - Game experience 4/5
 
-### observaties
+### Observaties
 dingen die we tijds de test hebben waargenomen
 
-### feedback
+### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***P*** - ging goed, was snel te begrijpen\
    ***B*** - Honestly best fun
