@@ -41,6 +41,38 @@
   - ***B*** Een win conditie
 
 
+## Kishan
+Leeftijd 19
+
+samen met Brenden
+
+game je veel? 5/5
+
+1: Hoe vond jij het spelen van de game gaan?\
+Wel goed maar de rat is kapot
+
+2: Wat vind je van de gameplay?\
+Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+
+3: Vond je dat kon samenwerken in de game?\
+Op zich wel we hebben kunnen overgooien
+
+4: Wat vind jij van de rat(enemy)?\
+Hij is wel grappig
+
+5: Vond je dat de arrow guide jouw hielp?\
+Ja
+
+6: Vind je het spelen lastig of moeilijk?\
+Nee het is best simple
+
+7: Was het spel gelijk duidelijk of had je er moeite mee?\
+Het was duidelijk naar een echte uitleg
+
+8: Wat zou je toevoegen aan de game?\
+Sprint met stamina
+
+
 
 
 ## Brenden
