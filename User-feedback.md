@@ -9,12 +9,12 @@
   - Game experience 4/5
 
 1. Hoe vond jij het spelen van de game gaan?\
-  - **K** Wel goed maar de rat is kapot
-  - **B** Zonder win conditie liep de fun wel iets naar beneden, maar de ratten maken het spel wel geinig
+  - ***K*** Wel goed maar de rat is kapot
+  - ***B*** Zonder win conditie liep de fun wel iets naar beneden, maar de ratten maken het spel wel geinig
 
 2. Wat vind je van de gameplay?\
-  - **K** Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
-  - **B** Simple maar ook grappig
+  - ***K*** Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+  - ***B*** Simple maar ook grappig
 
 3. Vond je dat kon samenwerken in de game?\
   - **K** Op zich wel we hebben kunnen overgooien
