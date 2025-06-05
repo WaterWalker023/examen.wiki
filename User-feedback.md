@@ -10,7 +10,7 @@ game je veel?
 Wel goed maar de rat is kapot
 
 - Wat vind je van de gameplay?\
--Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+- Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
 
 - Vond je dat kon samenwerken in de game?\
 Op zich wel we hebben kunnen overgooien
