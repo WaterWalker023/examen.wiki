@@ -7,28 +7,28 @@ samen met Brenden
 game je veel?
 5/5
 - Hoe vond jij het spelen van de game gaan?\
- - Wel goed maar de rat is kapot
+  - Wel goed maar de rat is kapot
 
 - Wat vind je van de gameplay?\
- - Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+  - Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
 
 - Vond je dat kon samenwerken in de game?\
- - Op zich wel we hebben kunnen overgooien
+  - Op zich wel we hebben kunnen overgooien
 
 - Wat vind jij van de rat(enemy)?\
- - Hij is wel grappig 
+  - Hij is wel grappig 
 
 - Vond je dat de arrow guide jouw hielp?\
- - Ja
+  - Ja
 
 - Vind je het spelen lastig of moeilijk?\
- - Nee het is best simple
+  - Nee het is best simple
 
 - Was het spel gelijk duidelijk of had je er moeite mee?\
- - Het was duidelijk naar een echte uitleg 
+  - Het was duidelijk naar een echte uitleg 
 
 - Wat zou je toevoegen aan de game?\
- - Sprint met stamina 
+  - Sprint met stamina 
 
 
 
