@@ -17,28 +17,28 @@
   - ***B*** Simple maar ook grappig
 
 3. Vond je dat kon samenwerken in de game?\
-  - **K** Op zich wel we hebben kunnen overgooien
-  - **B** Ja met het doorgeven van de groentjes
+  - ***K*** Op zich wel we hebben kunnen overgooien
+  - ***B*** Ja met het doorgeven van de groentjes
 
 4. Wat vind jij van de rat(enemy)?\
-  - **K** Hij is wel grappig 
-  - **B** De functionaliteit viel weg door te springen maar het gaf wel een leuke uitdaging 
+  - ***K*** Hij is wel grappig 
+  - ***B*** De functionaliteit viel weg door te springen maar het gaf wel een leuke uitdaging 
 
 5. Vond je dat de arrow guide jouw hielp?\
-  - **K** Ja
-  - **B** Niet echt op gelet, mede doordat ie niet heel erg duidelijk was
+  - ***K*** Ja
+  - ***B*** Niet echt op gelet, mede doordat ie niet heel erg duidelijk was
 
 6. Vind je het spelen lastig of moeilijk?\
-  - **K** Nee het is best simple
-  - **B** Was best te doen
+  - ***K*** Nee het is best simple
+  - ***B*** Was best te doen
 
 7. Was het spel gelijk duidelijk of had je er moeite mee?\
-  - **K** Het was duidelijk naar een echte uitleg 
-  - **B** Mij werd verteld welke klopjes wat deden
+  - ***K*** Het was duidelijk naar een echte uitleg 
+  - ***B*** Mij werd verteld welke klopjes wat deden
 
 8. Wat zou je toevoegen aan de game?\
-  - **K** Sprint met stamina 
-  - **B** Een win conditie
+  - ***K*** Sprint met stamina 
+  - ***B*** Een win conditie
 
 
 
