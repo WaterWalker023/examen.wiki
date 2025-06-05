@@ -11,7 +11,21 @@
     - Game experience 4/5
 
 ### observaties
-dingen die we tijds de test hebben waargenomen
+- better duidelijk maken wie welke kant is
+- rat werkt niet lekker
+- andre rat ws weg?
+- delay throw
+- ratten lopen in elkaar vast
+- rat animaties blijft in lopen zitten
+- geen win condition
+- kan de rat iemand dooden--
+- stamina voor rennen misschien ook voor jump
+- je kan gewoon langs de rat lopen 
+- Veelte makkelijk de rat ontwijken
+- animatie van player jump moet naar loop inplaatst van bij het einde blijven
+- check waar je kan jumpen
+
+
 
 ### feedback
 1. Hoe vond jij het spelen van de game gaan?\
