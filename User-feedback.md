@@ -8,6 +8,10 @@
   - Leeftijd 27
   - Game experience 4/5
 
+### observaties
+dingen die we tijds de test hebben waargenomen
+
+### feedback
 1. Hoe vond jij het spelen van de game gaan?\
   - ***K*** Wel goed maar de rat is kapot
   - ***B*** Zonder win conditie liep de fun wel iets naar beneden, maar de ratten maken het spel wel geinig
