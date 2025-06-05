@@ -80,14 +80,14 @@
     - Game experience 5/5
 
 ### Observaties
--Kan niet meerdere dingen oppakken.\
--Niet duidelijk of je gedood bent door de rat.\
--Ratten vallen je niet echt aan.\
--Arrow wijst niet naar huidige ingredienten.\
--Zit een delay in het gooien van een ingredient.\
--Sommige objecten hebben geen collision tegen spelers.\
--Kan niet springen als je op de ui staat.\
--Rat kan je niet doden terwijl je springt.
+- Kan niet meerdere dingen oppakken.\
+- Niet duidelijk of je gedood bent door de rat.\
+- Ratten vallen je niet echt aan.\
+- Arrow wijst niet naar huidige ingredienten.\
+- Zit een delay in het gooien van een ingredient.\
+- Sommige objecten hebben geen collision tegen spelers.\
+- Kan niet springen als je op de ui staat.\
+- Rat kan je niet doden terwijl je springt.
 
 ### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
