@@ -1,5 +1,7 @@
 ## User test #1
 
+[footage](https://youtu.be/wLef0IBAE-s?si=Ip04xUqhoQ4h-x6P)
+
 - Kishan
     - Leeftijd 19
     - game experience 5/5
@@ -52,6 +54,8 @@ dingen die we tijds de test hebben waargenomen
    ***B*** - Een win conditie
 
 ## User test #2
+
+[footage](https://youtu.be/JK2cv8r3Ad0?si=VclZAqk1B6YRryMf)
 
 - Nick
     - Leeftijd 20
@@ -106,6 +110,8 @@ dingen die we tijds de test hebben waargenomen
 
 ## User test #3
 
+[footage](https://youtu.be/2gbNvSLRHME?si=VHyUG2bymgjRl8ez)
+
 - Phoenix
     - Leeftijd 19
     - game experience 3/5
@@ -159,6 +165,8 @@ dingen die we tijds de test hebben waargenomen
 
 ## User test #4
 
+[footage](https://youtu.be/X0S_EDLk0kg?si=tE5hT917ajJ8wHxW)
+
 - Esther
     - Leeftijd 57
     - game experience 2/5
@@ -211,6 +219,8 @@ dingen die we tijds de test hebben waargenomen
    ***R*** - Een overzichtskaartje waar je bent en waar je moet zijn zou wel behulpzaam zijn.
 
 ## User test #5
+
+[footage]()
 
 - B
     - Leeftijd 0
