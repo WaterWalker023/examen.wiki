@@ -1,34 +1,44 @@
-## Kishan
+## User test #1
 
-Leeftijd 19
+- Kishan 
+  - Leeftijd 19
+  - game experience 5/5
 
-samen met Brenden
+- Brenden 
+  - Leeftijd 27
+  - Game experience 4/5
 
-game je veel?
-5/5
-- Hoe vond jij het spelen van de game gaan?\
-  - Wel goed maar de rat is kapot
+1. Hoe vond jij het spelen van de game gaan?\
+  - **K** Wel goed maar de rat is kapot
+  - **B** Zonder win conditie liep de fun wel iets naar beneden, maar de ratten maken het spel wel geinig
 
-- Wat vind je van de gameplay?\
-  - Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+2. Wat vind je van de gameplay?\
+  - **K** Leuk voor de eerste paar keren maar werd repetitive en saai naar mate we langer speelde
+  - **B** Simple maar ook grappig
 
-- Vond je dat kon samenwerken in de game?\
-  - Op zich wel we hebben kunnen overgooien
+3. Vond je dat kon samenwerken in de game?\
+  - **K** Op zich wel we hebben kunnen overgooien
+  - **B** Ja met het doorgeven van de groentjes
 
-- Wat vind jij van de rat(enemy)?\
-  - Hij is wel grappig 
+4. Wat vind jij van de rat(enemy)?\
+  - **K** Hij is wel grappig 
+  - **B** De functionaliteit viel weg door te springen maar het gaf wel een leuke uitdaging 
 
-- Vond je dat de arrow guide jouw hielp?\
-  - Ja
+5. Vond je dat de arrow guide jouw hielp?\
+  - **K** Ja
+  - **B** Niet echt op gelet, mede doordat ie niet heel erg duidelijk was
 
-- Vind je het spelen lastig of moeilijk?\
-  - Nee het is best simple
+6. Vind je het spelen lastig of moeilijk?\
+  - **K** Nee het is best simple
+  - **B** Was best te doen
 
-- Was het spel gelijk duidelijk of had je er moeite mee?\
-  - Het was duidelijk naar een echte uitleg 
+7. Was het spel gelijk duidelijk of had je er moeite mee?\
+  - **K** Het was duidelijk naar een echte uitleg 
+  - **B** Mij werd verteld welke klopjes wat deden
 
-- Wat zou je toevoegen aan de game?\
-  - Sprint met stamina 
+8. Wat zou je toevoegen aan de game?\
+  - **K** Sprint met stamina 
+  - **B** Een win conditie
 
 
 
