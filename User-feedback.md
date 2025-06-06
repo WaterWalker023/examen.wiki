@@ -245,51 +245,51 @@ dingen die we tijds de test hebben waargenomen
 
 - Jamie
     - Leeftijd 17
-    - game experience 0/5
+    - game experience 4/5
 
 - Jesse
     - Leeftijd 12
-    - Game experience 0/5
+    - Game experience 2/5
 
 ### observaties
 dingen die we tijds de test hebben waargenomen
 
 ### feedback
 1. Hoe vond jij het spelen van de game gaan?\
-   ***Jamie*** - Goed leuk idee maar onduidelijk\
-   ***Jesse*** - Leuk maar een beetje onduidelijk
+   ***Ja*** - Goed leuk idee maar onduidelijk\
+   ***Je*** - Leuk maar een beetje onduidelijk
 
 
 2. Wat vind je van de gameplay?\
-   ***Jamie*** - Goed prima graphics\
-   ***Jesse*** - Ik vond de game heel leuk maar de eerste keer spellen was mij onduidelijk 
+   ***Ja*** - Goed prima graphics\
+   ***Je*** - Ik vond de game heel leuk maar de eerste keer spellen was mij onduidelijk 
 
 
 3. Vond je dat kon samenwerken in de game?\
-   ***Jamie*** - Niet in mijn ervaring\
-   ***Jesse*** - ik had niet gelijk door dat je moest samewerken
+   ***Ja*** - Niet in mijn ervaring\
+   ***Je*** - ik had niet gelijk door dat je moest samewerken
 
 
 4. Wat vind jij van de rat(enemy)?\
-   ***Jamie*** - Goed maar kan geluid maken dat je weet dat die er is\
-   ***Jesse*** - hij maakt de game leuker 
+   ***Ja*** - Goed maar kan geluid maken dat je weet dat die er is\
+   ***Je*** - hij maakt de game leuker 
 
 
 5. Vond je dat de arrow guide jouw hielp?\
-   ***Jamie*** - Ja die hielp\
-   ***Jesse*** - fijn want anders wist ik niks wat ik moest doen
+   ***Ja*** - Ja die hielp\
+   ***Je*** - fijn want anders wist ik niks wat ik moest doen
 
 
 6. Vind je het spelen lastig of moeilijk?\
-   ***Jamie*** - Gemiddeld\
-   ***Jesse*** - ja en nee je kan ze simpel pakken maar de rat maakt het wel lastigger
+   ***Ja*** - Gemiddeld\
+   ***Je*** - ja en nee je kan ze simpel pakken maar de rat maakt het wel lastigger
 
 
 7. Was het spel gelijk duidelijk of had je er moeite mee?\
-   ***Jamie*** - Moeite met de bedoeling van het spel\
-   ***Jesse*** - ik had er een beetje moete mee maar daarna begreep ik het wel
+   ***Ja*** - Moeite met de bedoeling van het spel\
+   ***Je*** - ik had er een beetje moete mee maar daarna begreep ik het wel
 
 
 8. Wat zou je toevoegen aan de game?\
-   ***Jamie*** - Geluid voor de rat en een uitleg aan het begin van wat je moet doen\
-   ***Jesse*** - een grotere map en wat meer obstakels
+   ***Ja*** - Geluid voor de rat en een uitleg aan het begin van wat je moet doen\
+   ***Je*** - een grotere map en wat meer obstakels
