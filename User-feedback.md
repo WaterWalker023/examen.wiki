@@ -243,12 +243,12 @@ dingen die we tijds de test hebben waargenomen
 
 [footage]()
 
-- B
-    - Leeftijd 0
+- Jamie
+    - Leeftijd 17
     - game experience 0/5
 
-- B
-    - Leeftijd 0
+- Jesse
+    - Leeftijd 12
     - Game experience 0/5
 
 ### observaties
@@ -256,40 +256,40 @@ dingen die we tijds de test hebben waargenomen
 
 ### feedback
 1. Hoe vond jij het spelen van de game gaan?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Goed leuk idee maar onduidelijk 
+   ***Jesse*** - Leuk maar een beetje onduidelijk
 
 
 2. Wat vind je van de gameplay?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Goed prima graphics 
+   ***Jesse*** - Ik vond de game heel leuk maar de eerste keer spellen was mij onduidelijk 
 
 
 3. Vond je dat kon samenwerken in de game?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Niet in mijn ervaring
+   ***Jesse*** - ik had niet gelijk door dat je moest samewerken
 
 
 4. Wat vind jij van de rat(enemy)?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Goed maar kan geluid maken dat je weet dat die er is
+   ***Jesse*** - hij maakt de game leuker 
 
 
 5. Vond je dat de arrow guide jouw hielp?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Ja die hielp
+   ***Jesse*** - fijn want anders wist ik niks wat ik moest doen
 
 
 6. Vind je het spelen lastig of moeilijk?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Gemiddeld
+   ***Jesse*** - ja en nee je kan ze simpel pakken maar de rat maakt het wel lastigger
 
 
 7. Was het spel gelijk duidelijk of had je er moeite mee?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Moeite met de bedoeling van het spel
+   ***Jesse*** - ik had er een beetje moete mee maar daarna begreep ik het wel
 
 
 8. Wat zou je toevoegen aan de game?\
-   ***B*** -
-   ***B*** -
+   ***Jamie*** - Geluid voor de rat en een uitleg aan het begin van wat je moet doen 
+   ***Jesse*** - een grotere map en wat meer obstakels
