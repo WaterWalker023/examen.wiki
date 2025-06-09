@@ -241,7 +241,7 @@ dingen die we tijds de test hebben waargenomen
 
 ## User test #5
 
-[footage]()
+[footage](https://youtu.be/BTgnIpnf1UU)
 
 - Jamie
     - Leeftijd 17
