@@ -249,7 +249,7 @@
 Het was niet duidelijk wat er gedaan moest worden en wat het menu in het midden was
 ratten blijven nog steeds in elkaar vast lopen
 
-### feedback
+### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***Ja*** - Goed leuk idee maar onduidelijk\
    ***Je*** - Leuk maar een beetje onduidelijk
