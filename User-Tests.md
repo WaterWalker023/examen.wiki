@@ -193,7 +193,7 @@
     - Leeftijd 60
     - Game experience 1/5
 
-### feedback
+### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***E*** - Lastig in het begin. Ik had wat moeite met de weg vinden. Dat ging later beter.\
    ***R*** - Lastig
