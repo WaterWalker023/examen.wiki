@@ -252,7 +252,8 @@ dingen die we tijds de test hebben waargenomen
     - Game experience 2/5
 
 ### observaties
-dingen die we tijds de test hebben waargenomen
+Het was niet duidelijk wat er gedaan moest worden en wat het menu in het midden was
+ratten blijven nog steeds in elkaar vast lopen
 
 ### feedback
 1. Hoe vond jij het spelen van de game gaan?\
