@@ -117,13 +117,6 @@
 
 [Footage](https://youtu.be/2gbNvSLRHME?si=VHyUG2bymgjRl8ez)
 
-### Observaties
-
-- Niet duidelijk of je gedood bent door de rat.
-- Veel te makkelijk de rat ontwijken.
-- Geen win condition.
-- Andere rat is weg?
-
 - Phoenix
   - Leeftijd 19
   - Game experience 3/5
@@ -131,6 +124,14 @@
 - Boaz
   - Leeftijd 20
   - Game experience 4/5
+
+### Observaties
+
+- Niet duidelijk of je gedood bent door de rat.
+- Veel te makkelijk de rat ontwijken.
+- Geen win condition.
+- Andere rat is weg?
+
 
 ### Feedback
 
@@ -169,8 +170,6 @@
 ## User test #4
 
 [footage](https://youtu.be/X0S_EDLk0kg?si=tE5hT917ajJ8wHxW)
-
-### Observaties
 
 - Esther
   - Leeftijd 57
