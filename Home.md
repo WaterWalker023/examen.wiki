@@ -5,7 +5,7 @@ Welcome to the Sprout Scouts wiki!
 - 🔗 [**PipeLine agreement**](https://github.com/WaterWalker023/examen/wiki/Pipeline)
 <br />
 
-- 🎥 [**User Testing**](https://github.com/WaterWalker023/examen/wiki/User-feedback)
+- 🎥 [**User Testing**](https://github.com/WaterWalker023/examen/wiki/User-Tests)
 <br />
 
 - 📜 [**Code Conventies**](https://github.com/WaterWalker023/examen/wiki/code-conventies)  
