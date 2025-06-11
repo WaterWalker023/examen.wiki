@@ -141,9 +141,6 @@
     - Leeftijd 20
     - Game experience 4/5
 
-### Observaties
-dingen die we tijds de test hebben waargenomen
-
 ### Feedback
 1. Hoe vond jij het spelen van de game gaan?\
    ***P*** - ging goed, was snel te begrijpen\
@@ -195,9 +192,6 @@ dingen die we tijds de test hebben waargenomen
 - Rob
     - Leeftijd 60
     - Game experience 1/5
-
-### observaties
-dingen die we tijds de test hebben waargenomen
 
 ### feedback
 1. Hoe vond jij het spelen van de game gaan?\
