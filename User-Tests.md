@@ -245,7 +245,7 @@
     - Leeftijd 12
     - Game experience 2/5
 
-### observaties
+### Observaties
 Het was niet duidelijk wat er gedaan moest worden en wat het menu in het midden was
 ratten blijven nog steeds in elkaar vast lopen
 
