@@ -179,6 +179,12 @@
   - Leeftijd 60
   - Game experience 1/5
 
+
+### Observaties
+- Controlers een vaste kant geven
+- Duidelijker maken welke kant je op moet
+
+
 ### Feedback
 
 1. Hoe vond jij het spelen van de game gaan?\
